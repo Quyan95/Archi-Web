@@ -161,6 +161,16 @@
 
 @media screen and (max-width: 540px) {
 
+    /* Navbar */
+    .nav {
+        padding: 25px 0;
+    }
+
+    /* header */
+    .header__items {
+        padding: 0 15px;
+    }
+
     /* services */
     .services__icons {
         flex-direction: column;
