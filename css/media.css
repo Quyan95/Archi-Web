@@ -161,6 +161,11 @@
 
 @media screen and (max-width: 540px) {
 
+    /* Modal */
+    .modal-content {
+        width: 100%;
+    }
+
     /* Navbar */
     .nav {
         padding: 25px 0;
